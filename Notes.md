@@ -3,6 +3,8 @@
 * Background images? Should we sub-module [vdoer.github.io](https://github.com/vdoer/vdoer.github.io)?
 * have some kind of online/offline switch?
 * hit GitHub API to make an access token for grip automation?
+* install VSCodium from source
+  * install neovim plugin from source
 
 # Windows
 
