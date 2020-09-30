@@ -5,6 +5,7 @@
 * hit GitHub API to make an access token for grip automation?
 * install VSCodium from source
   * install neovim plugin from source
+* vim trim whitespace? script to do it? (e.g. fix whitespace errors when committing)
 
 # Windows
 
