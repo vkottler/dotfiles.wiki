@@ -23,11 +23,11 @@
 
 ## Backlog
 
-* Can we commit our Ctrl+Shift+T shortcut file to [Windows Terminal](https://docs.microsoft.com/en-us/windows/terminal/) in here? Can we create it on the fly maybe?
-* Install other system dependencies like Slack, Discord, Firefox, Chrome, VLC, Audacity
-* Automate WSL install(s) and initial VM
-* Windows settings controlled here?
-* symlink Windows Terminal profile
+- [ ] Can we commit our Ctrl+Shift+T shortcut file to [Windows Terminal](https://docs.microsoft.com/en-us/windows/terminal/) in here? Can we create it on the fly maybe?
+- [x] Install other system dependencies like Slack, Discord, Firefox, Chrome, VLC, Audacity
+- [ ] Automate WSL install(s) and initial VM
+- [ ] Windows settings controlled here?
+- [x] symlink Windows Terminal profile
 
 # Linux
 
