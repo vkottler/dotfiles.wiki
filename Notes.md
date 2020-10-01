@@ -1,22 +1,37 @@
 # Universal
 
+## TODO
+
+* vim trim whitespace? script to do it? (e.g. fix whitespace errors when committing)
+
+## Backlog
+
 * Background images? Should we sub-module [vdoer.github.io](https://github.com/vdoer/vdoer.github.io)?
 * have some kind of online/offline switch?
 * hit GitHub API to make an access token for grip automation?
-* install VSCodium from source
-  * install neovim plugin from source
-* vim trim whitespace? script to do it? (e.g. fix whitespace errors when committing)
+* ~~install VSCodium from source~~
+  * this is not a thing, you can build vscode from source, though
+  * install neovim plugin from source (maybe, likely not necessary)
+    * at that point we should be installing nvim from source, too
 
 # Windows
+
+## TODO
+
+* make sure neovim config loading isn't broken (check `link_files.ps1`)
+* symlink settings.json for Windows like we're now doing for Linux
+
+## Backlog
 
 * Can we commit our Ctrl+Shift+T shortcut file to [Windows Terminal](https://docs.microsoft.com/en-us/windows/terminal/) in here? Can we create it on the fly maybe?
 * Install other system dependencies like Slack, Discord, Firefox, Chrome, VLC, Audacity
 * Automate WSL install(s) and initial VM
 * Windows settings controlled here?
 * symlink Windows Terminal profile
-* symlink VSCodium profile
 
 # Linux
+
+## Backlog
 
 * install + switch to desired graphical environment and login manager
 * perform initial system tweaks (e.g. things done currently in GNOME Tweak Tool)
