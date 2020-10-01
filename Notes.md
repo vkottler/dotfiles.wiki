@@ -18,8 +18,8 @@
 
 ## TODO
 
-* make sure neovim config loading isn't broken (check `link_files.ps1`)
-* symlink settings.json for Windows like we're now doing for Linux
+- [x] make sure neovim config loading isn't broken (check `link_files.ps1`)
+- [x] symlink settings.json for Windows like we're now doing for Linux
 
 ## Backlog
 
