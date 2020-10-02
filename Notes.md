@@ -3,6 +3,12 @@
 ## TODO
 
 * vim trim whitespace? script to do it? (e.g. fix whitespace errors when committing)
+* "what's installed" should probably be a configuration, even for sub-installations like extension
+  * [example for Visual Studio Code](https://github.com/bodil/vscode-init-script)
+    * example [use-package](https://github.com/bodil/vscode-use-package) semantics
+  * this *could* depend on [Rust](https://www.rust-lang.org/) if we force it to be installed as a baseline
+    * curious what file formats it can parse by default
+    * this could make some installation steps common
 
 ## Backlog
 
