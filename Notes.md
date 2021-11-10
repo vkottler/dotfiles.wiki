@@ -2,6 +2,9 @@
 
 ## TODO
 
+* The bash scripts should intelligently determine where they are in the repository using `git rev-parse --show-toplevel`
+* We should probably clone source repos for certain things, like [neovim](https://github.com/neovim/neovim)
+  * especially if we are periodically pulling the nightly build
 * vim trim whitespace? script to do it? (e.g. fix whitespace errors when committing)
 * "what's installed" should probably be a configuration, even for sub-installations like extension
   * [example for Visual Studio Code](https://github.com/bodil/vscode-init-script)
