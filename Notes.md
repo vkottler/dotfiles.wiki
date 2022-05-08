@@ -48,4 +48,4 @@
 ## Drivers
 
 * Linksys WUSB6300 V2 (according to `lsusb`)
-** https://forums.linuxmint.com/viewtopic.php?t=365733 -> https://forums.linuxmint.com/viewtopic.php?p=2114786#p2114786
+  * https://forums.linuxmint.com/viewtopic.php?t=365733 -> https://forums.linuxmint.com/viewtopic.php?p=2114786#p2114786
